@@ -12,7 +12,7 @@ Ce dépôt sera mis à jour progressivement au fur et à mesure de mes nouveaux 
 
 | Bootcamp | Description | Contexte |
 |---|---|---|
-| BootCamp B2 Sup de Vinci | Fusion de plusieurs entreprises rachetées par un groupe. | École |
+| BootCamp B3 Sup de Vinci | Fusion de plusieurs entreprises rachetées par un groupe. | École |
 
 ## 🔄 Mises à jour
 
